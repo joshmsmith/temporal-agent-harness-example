@@ -6,6 +6,7 @@ import { Composer } from "./components/Composer.jsx";
 import { LoginScreen } from "./components/LoginScreen.jsx";
 import { Messages, TurnTraceDrawer } from "./components/Messages.jsx";
 import { ToolsWindow } from "./components/ToolsWindow.jsx";
+import { InfraRepairPanel } from "./components/InfraRepair.jsx";
 import { artifactNeedsTextFetch, artifactPreviewKind } from "./utils/artifacts.js";
 import { jsonHeaders, responseErrorText } from "./utils/http.js";
 import { mcpOAuthStartUrl } from "./utils/tools.js";
@@ -2083,6 +2084,9 @@ export default function App() {
           onOpenTools={() =>
             setState((previous) => ({ ...previous, toolsWindowOpen: true }))
           }
+          onOpenInfraRepair={() =>
+            setState((previous) => ({ ...previous, infraRepairOpen: true }))
+          }
           onEnsureDemoWorkspace={ensureDemoWorkspace}
           onCrashDemoWorkspace={crashDemoWorkspace}
           onDeleteDemoWorkspace={deleteDemoWorkspace}
@@ -2218,6 +2222,10 @@ export default function App() {
         <ArtifactViewer
           viewer={state.artifactViewer}
           onClose={closeArtifactViewer}
+        />
+        <InfraRepairPanel
+          open={state.infraRepairOpen}
+          onClose={() => setState((previous) => ({ ...previous, infraRepairOpen: false }))}
         />
       </div>
     </>

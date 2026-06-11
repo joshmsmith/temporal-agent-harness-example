@@ -1,0 +1,59 @@
+{
+  "equipment_life_expectancy": [
+    {
+      "equipment_id": "EQ-10001",
+      "equipment_type": "router",
+      "expected_life_years": 7,
+      "install_date": "2018-04-10",
+      "expected_end_of_life": "2025-04-10",
+      "age_years": 7.5,
+      "life_used_percent": 107,
+      "status": "past-end-of-life",
+      "notes": "Past expected end of life. Replacement recommended."
+    },
+    {
+      "equipment_id": "EQ-10002",
+      "equipment_type": "database_server",
+      "expected_life_years": 5,
+      "install_date": "2022-01-15",
+      "expected_end_of_life": "2027-01-15",
+      "age_years": 3.75,
+      "life_used_percent": 75,
+      "status": "approaching-end-of-life",
+      "notes": "75% of expected life used. Plan replacement within 18 months."
+    },
+    {
+      "equipment_id": "EQ-10003",
+      "equipment_type": "network_switch",
+      "expected_life_years": 8,
+      "install_date": "2017-06-01",
+      "expected_end_of_life": "2025-06-01",
+      "age_years": 8.4,
+      "life_used_percent": 105,
+      "status": "past-end-of-life",
+      "notes": "Past end of life and currently down. Immediate replacement required."
+    },
+    {
+      "equipment_id": "EQ-10004",
+      "equipment_type": "load_balancer",
+      "expected_life_years": 6,
+      "install_date": "2021-05-20",
+      "expected_end_of_life": "2027-05-20",
+      "age_years": 4.4,
+      "life_used_percent": 73,
+      "status": "mid-life",
+      "notes": "Operating normally within expected life."
+    },
+    {
+      "equipment_id": "EQ-10005",
+      "equipment_type": "storage",
+      "expected_life_years": 5,
+      "install_date": "2020-10-01",
+      "expected_end_of_life": "2025-10-01",
+      "age_years": 5.05,
+      "life_used_percent": 101,
+      "status": "past-end-of-life",
+      "notes": "Just past end of life. SMART pre-failure indicators present. Urgent replacement needed."
+    }
+  ]
+}

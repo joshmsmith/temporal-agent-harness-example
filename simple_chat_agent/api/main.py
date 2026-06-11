@@ -86,6 +86,10 @@ from simple_chat_agent.api.routes.tools import (
     ToolRouteDeps,
     create_tools_router,
 )
+from simple_chat_agent.api.routes.infra_repair import (
+    InfraRepairRouteDeps,
+    create_infra_repair_router,
+)
 from simple_chat_agent.api.streaming import StreamBroker
 from simple_chat_agent.api.temporal_ui import temporal_ui_user_workflows_url
 from simple_chat_agent.common.mcp_auth import (
@@ -912,6 +916,14 @@ app.include_router(
             upsert_user_mcp_server=_upsert_user_mcp_server,
             github_tools_enabled=github_tools_enabled,
             mcp_oauth_flows=_mcp_oauth_flows,
+        )
+    )
+)
+app.include_router(
+    create_infra_repair_router(
+        InfraRepairRouteDeps(
+            client=_client,
+            current_user=_current_user,
         )
     )
 )

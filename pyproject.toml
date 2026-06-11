@@ -21,3 +21,12 @@ dependencies = [
     "uvicorn>=0.47.0",
     "sse-starlette>=3.4.4",
 ]
+
+[dependency-groups]
+dev = [
+    "pytest>=9.0.3",
+    "pytest-asyncio>=1.4.0",
+]
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"

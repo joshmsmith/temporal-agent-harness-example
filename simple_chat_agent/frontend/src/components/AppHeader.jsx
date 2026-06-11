@@ -16,6 +16,7 @@ export function AppHeader({
   status,
   onNewChat,
   onOpenTools,
+  onOpenInfraRepair,
   onEnsureDemoWorkspace,
   onCrashDemoWorkspace,
   onDeleteDemoWorkspace,
@@ -69,6 +70,9 @@ export function AppHeader({
             </button>
             <button type="button" onClick={onOpenTools}>
               Tools
+            </button>
+            <button type="button" onClick={onOpenInfraRepair}>
+              Infra Repair
             </button>
             <button type="button" onClick={onLogout}>
               Logout

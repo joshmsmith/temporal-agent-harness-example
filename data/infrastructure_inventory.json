@@ -1,0 +1,101 @@
+{
+  "infrastructure_inventory": [
+    {
+      "id": "EQ-10001",
+      "name": "Core Router Alpha",
+      "type": "router",
+      "location": "DataCenter-A",
+      "status": "degraded",
+      "firmware_version": "12.4.1",
+      "configuration_version": "3.2.0",
+      "last_maintenance": "2024-03-15",
+      "uptime_days": 892,
+      "temperature_celsius": 78,
+      "cpu_utilization_percent": 87,
+      "memory_utilization_percent": 91,
+      "alerts": [
+        "High CPU utilization sustained >80% for 48h",
+        "Memory utilization approaching critical threshold"
+      ],
+      "warranty_status": "Active",
+      "warranty_expiration": "2026-12-01"
+    },
+    {
+      "id": "EQ-10002",
+      "name": "Database Primary Cluster",
+      "type": "database_server",
+      "location": "DataCenter-A",
+      "status": "degraded-performance",
+      "firmware_version": "8.0.32",
+      "configuration_version": "2.1.4",
+      "last_maintenance": "2024-01-10",
+      "uptime_days": 512,
+      "temperature_celsius": 65,
+      "cpu_utilization_percent": 82,
+      "memory_utilization_percent": 88,
+      "alerts": [
+        "Index fragmentation at 73%",
+        "Query response time degraded 3x baseline"
+      ],
+      "warranty_status": "Active",
+      "warranty_expiration": "2027-06-01"
+    },
+    {
+      "id": "EQ-10003",
+      "name": "Edge Switch Rack-3",
+      "type": "network_switch",
+      "location": "DataCenter-B",
+      "status": "Down",
+      "firmware_version": "6.1.2",
+      "configuration_version": "1.8.0",
+      "last_maintenance": "2023-08-20",
+      "uptime_days": 0,
+      "temperature_celsius": 42,
+      "cpu_utilization_percent": 0,
+      "memory_utilization_percent": 0,
+      "alerts": [
+        "Device unresponsive — link failure detected",
+        "No heartbeat received for 4h"
+      ],
+      "warranty_status": "Expired",
+      "warranty_expiration": "2025-01-01"
+    },
+    {
+      "id": "EQ-10004",
+      "name": "Load Balancer Primary",
+      "type": "load_balancer",
+      "location": "DataCenter-A",
+      "status": "Operational",
+      "firmware_version": "4.3.0",
+      "configuration_version": "2.0.1",
+      "last_maintenance": "2025-11-01",
+      "uptime_days": 220,
+      "temperature_celsius": 48,
+      "cpu_utilization_percent": 42,
+      "memory_utilization_percent": 55,
+      "alerts": [],
+      "warranty_status": "Active",
+      "warranty_expiration": "2028-01-01"
+    },
+    {
+      "id": "EQ-10005",
+      "name": "Backup Storage Array",
+      "type": "storage",
+      "location": "DataCenter-B",
+      "status": "warning",
+      "firmware_version": "3.7.1",
+      "configuration_version": "1.5.2",
+      "last_maintenance": "2023-12-01",
+      "uptime_days": 1100,
+      "temperature_celsius": 71,
+      "cpu_utilization_percent": 55,
+      "memory_utilization_percent": 78,
+      "alerts": [
+        "Disk array approaching 85% capacity",
+        "2 drives showing pre-failure SMART indicators"
+      ],
+      "warranty_status": "Active",
+      "warranty_expiration": "2026-09-01"
+    }
+  ]
+}

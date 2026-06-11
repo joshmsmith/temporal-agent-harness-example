@@ -62,6 +62,7 @@ export const initialState = {
   resolvingApprovals: new Set(),
   recoveringMissingWorkflow: false,
   toolsWindowOpen: false,
+  infraRepairOpen: false,
   artifactViewer: emptyArtifactViewer,
   draftConversation: true,
   draftSystemPrompt: defaultSystemPrompt,
